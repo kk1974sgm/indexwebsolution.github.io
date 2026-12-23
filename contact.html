@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--ink:#17243b;--muted:#66738a;--brand:#2563eb;--brand-dark:#1746b3;--accent:#12b8a6;--line:#e5eaf2;--soft:#f4f7fc;--white:#fff;--shadow:0 18px 55px rgba(27,48,86,.10)}
+  <style>  
+    :root{--p:#5e2192;--pd:#42146b;--pale:#faf7fd;--soft:#f3eafa;--white:#fff;--ink:#241b2b;--muted:#746b7b;--line:#eadff1;--shadow:0 20px 55px rgba(66,20,107,.12)}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}
     .topbar{background:#14233d;color:#eaf0ff;font-size:13px}.topbar .container{display:flex;justify-content:space-between;gap:15px;padding:9px 0;flex-wrap:wrap}.topbar a{color:#fff}
     header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo{font:800 24px Manrope,sans-serif;letter-spacing:-1.2px;color:#17243b}.logo span{color:var(--brand)}.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--brand)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:8px;padding:12px 19px;background:var(--brand);color:#fff!important;font-weight:700;font-size:14px;transition:.2s;border:0;cursor:pointer}.nav-cta:hover,.btn:hover{background:var(--brand-dark);transform:translateY(-1px)}
@@ -24,7 +24,28 @@
 </head>
 <body>
   <div class="topbar"><div class="container"><span>WordPress · Shopify · SEO · Email Marketing</span><span>Talk to us: <a href="tel:+917988618308">+91 79886 18308</a> &nbsp;|&nbsp; <a href="mailto:contact@indexwebsolution.com">contact@indexwebsolution.com</a></span></div></div>
-  <header><div class="container nav"><a class="logo" href="index.html" aria-label="Index Web Solution home">I<span>W</span>S.</a><nav class="navlinks" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html" aria-current="page">Contact</a></nav><a class="nav-cta" href="#contact-form">Get a Free Quote <span aria-hidden="true">↗</span></a></div></header>
+  <header><div class="wrap nav">
+<a class="brand" href="index.html"><span class="mark">IWS</span> Index<span style="color:var(--p)">Web Solution</span></a>
+<button class="mobile" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" aria-label="Main navigation">
+<div class="item" data-menu><button class="trigger" aria-expanded="false">Services <span>⌄</span></button>
+<div class="mega"><div class="mega-grid">
+<div class="mega-intro"><span class="eyebrow">Our expertise</span><h3>One partner for your digital growth.</h3><p>Connect strategy, search, paid media and AI across your customer journey.</p><a href="services.html">Explore all services ↗</a></div>
+<div class="mega-cols">
+<div class="mega-group"><h4>Search & visibility</h4>
+<a class="mega-link" href="seo.html"><i class="mico">⌕</i><span><strong>SEO Services</strong><small>Technical SEO, content and authority</small></span></a>
+<a class="mega-link" href="aeo.html"><i class="mico">✦</i><span><strong>AEO Services</strong><small>Visibility in AI-powered answers</small></span></a>
+<a class="mega-link" href="digital-marketing.html"><i class="mico">↗</i><span><strong>Digital Marketing</strong><small>Integrated multi-channel campaigns</small></span></a>
+</div>
+<div class="mega-group"><h4>Technology & growth</h4>
+<a class="mega-link" href="ai-agents.html"><i class="mico">✧</i><span><strong>AI Agent Development</strong><small>Agents for business workflows</small></span></a>
+<a class="mega-link" href="performance-marketing.html"><i class="mico">◎</i><span><strong>Performance Marketing</strong><small>Paid campaigns built around outcomes</small></span></a>
+<a class="mega-link" href="conversion-optimization.html"><i class="mico">⌘</i><span><strong>Conversion Optimization</strong><small>Improve leads and customer journeys</small></span></a>
+</div></div>
+<div class="mega-feature"><div><span class="eyebrow">Start with clarity</span><b>01</b><strong style="font-size:12px">Digital growth consultation</strong><p>Discuss your goals and find the right next step.</p></div><a href="contact.html">Book a conversation →</a></div>
+</div></div></div>
+<a href="about.html">About</a><a href="approach.html">Our approach</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a class="cta" href="contact.html">Contact us ↗</a>
+</nav></div></header>
   <main>
     <section class="hero"><div class="container"><span class="eyebrow">LET'S BUILD SOMETHING THAT WORKS</span><h1>Let's discuss your <span>next big idea.</span></h1><p>Tell us what you want to achieve. Get a free consultation, a clear recommendation and a no-obligation quote for your website, SEO or digital marketing project.</p><div class="crumb"><a href="index.html">Home</a> &nbsp;›&nbsp; Contact</div></div></section>
     <section class="contact-area" id="contact-form"><div class="container"><div class="section-intro"><span class="eyebrow">CONTACT INDEX WEB SOLUTION</span><h2>How can we help your business grow?</h2><p>Share a few details about your project. We’ll review your requirements and get back to you to discuss practical next steps.</p></div>
@@ -59,7 +80,7 @@
     </div></section>
     <section class="bottom-cta"><div class="container bottom-inner"><div><h2>Ready to take the next step?</h2><p>Get a free audit and free quote for your business.</p></div><a class="btn btn-light" href="#contact-form">Get a Free Consultation ↗</a></div></section>
   </main>
-  <footer><div class="container"><div class="footer-top"><div class="footer-brand"><a class="logo" href="index.html">I<span>W</span>S.</a><p>Index Web Solution helps businesses build a stronger online presence through website development, SEO, email marketing and practical digital automation.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a><a href="mailto:contact@indexwebsolution.com">Email us</a></nav></div><div class="copyright">© <span id="year">2026</span> Index Web Solution. All rights reserved.</div></div></footer>
+  <footer id="insights"><div class="wrap"><div class="footer-top"><div class="footer-about"><a class="brand" href="index.html" style="color:white"><span class="mark" style="background:white;color:var(--p)">IWS</span> Index Web Solution.</a><p>Digital marketing, search visibility and AI-powered solutions to help ambitious businesses grow.</p></div><div class="footer-links"><div><b>Services</b><a href="seo.html">SEO</a><a href="aeo.html">AEO</a><a href="ai-agents.html">AI agents</a></div><div><b>Company</b><a href="about.html">About</a><a href="#approach">Our approach</a><a href="contact.html">Contact us</a></div></div></div><div class="footer-bottom"><span>© 2026 Index Web Solution. All rights reserved.</span><span><a href="privacy-policy.html">Privacy</a> · <a href="terms-of-services.html">Terms</a></span></div></div></footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
