@@ -32,11 +32,17 @@
         <aside class="info-panel"><h2>Let’s start a conversation.</h2><p>Whether you need a new website, more visibility or better lead generation, we're ready to hear about your goals.</p>
           <div class="info-item"><div class="info-icon" aria-hidden="true">✉</div><div><small>Email us</small><a href="mailto:contact@indexwebsolution.com">contact@indexwebsolution.com</a></div></div>
           <div class="info-item"><div class="info-icon" aria-hidden="true">☎</div><div><small>Call / WhatsApp</small><a href="tel:+917988618308">+91 79886 18308</a></div></div>
+          <!--
           <div class="info-item"><div class="info-icon" aria-hidden="true">⌖</div><div><small>Our address</small><strong>#490-491, Housing Board,<br>Ambala Cantt, Haryana 133001, India</strong></div></div>
+          -->
           <div class="info-note"><strong>What happens next?</strong><br>We review your enquiry, understand what you need and contact you to discuss the best way forward.</div>
         </aside>
         <section class="form-panel"><h2>Send us your enquiry</h2><p>Fields marked with <span class="required">*</span> are required.</p>
-          <form action="send-contact.php" method="post" accept-charset="UTF-8">
+          <!--<form action="send-contact.php" method="post" accept-charset="UTF-8">-->
+          <form action="https://formsubmit.co/contact@indexwebsolution.com" method="POST">
+            <input type="hidden" name="_subject" value="New enquiry from Index Web Solution">
+            <input type="hidden" name="_next" value="https://indexwebsolution.com/thank-you.html">
+            <input type="hidden" name="_captcha" value="true">
             <div class="hp" aria-hidden="true"><label for="website_url">Leave this field empty</label><input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
             <div class="form-grid">
               <div class="field"><label for="name">Your name <span class="required">*</span></label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" required placeholder="Your full name"></div>
